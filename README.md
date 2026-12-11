@@ -2,7 +2,7 @@ Aligning software to the hardware and converging on the physics.
 
 Conway's law: a system ends up shaped like the organisations that built it. Each boundary between teams, projects or layers becomes a seam in the data path, and on the hot path every seam is paid for on every record: a copy, a conversion, a lock, a system call. I find those seams in the software I use, measure them, and remove them, upstream where the fix belongs.
 
-Next: an ASIC, likely soon, then maybe analog compute.
+Next: an ASIC, then analog compute.
 
 ### Upstream
 
